@@ -1,0 +1,5 @@
+docs/handoff/current.md
+.env
+.env.*
+node_modules/
+.DS_Store
